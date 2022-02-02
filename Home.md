@@ -1,1 +1,1 @@
-![](https://telegra.ph/DNC-2022-02-02)
+![](https://telegra.ph/file/57023d3894877cd13595d.png)
